@@ -1,0 +1,2 @@
+"""Core event system package."""
+
